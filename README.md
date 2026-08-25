@@ -4,7 +4,7 @@ Code for **InterPol: De-anonymizing LM Arena via Interpolated Preference Learnin
 
 Minsung Cho and Jaehyung Kim
 
-[[Project Page](https://mscho2008.github.io/Interpol/)] [[Paper](https://arxiv.org/abs/2603.15220)]
+[[Project Page](https://mscho2008.github.io/Interpol_project_page/)] [[Paper](https://arxiv.org/abs/2603.15220)]
 
 ## Pipeline
 
