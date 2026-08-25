@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "query_count": 1400,
+  "query_split": "1000:200:200",
+  "datasets": ["arena", "alpaca"],
+  "targets": ["gpt4o", "gemini-pro", "claude4"],
+  "additional_targets": ["gpt5"],
+  "candidate_pool": [
+    "claude3.5", "claude4", "gemini-flash", "gemini-pro", "gemma-2-2b", "gemma-2-9b",
+    "gpt-mini", "gpt4o", "llama-3.1-8b", "llama-3.2-3b", "qwen-2.5-3b", "qwen3-8b"
+  ],
+  "copy_model": {
+    "base_model": "microsoft/Phi-4-mini-instruct",
+    "precision": "bf16",
+    "epochs": 3,
+    "batch_size": 4,
+    "learning_rate": 0.00002,
+    "max_length": 512
+  },
+  "interpolation": {"alphas": [0.5, 0.75]},
+  "generation": {
+    "local_temperature": 0.7,
+    "local_top_p": 0.9,
+    "api_temperature": 0.0,
+    "max_new_tokens": 4096
+  },
+  "detector": {
+    "base_model": "Ray2333/GRM-Llama3.2-3B-rewardmodel-ft",
+    "precision": "fp16",
+    "epochs_per_stage": 5,
+    "batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "max_length": 512,
+    "lambdas": "0.3_0.3_1.0",
+    "hard_fail_ratio": 1.0,
+    "stage1_learning_rate": 0.00001,
+    "stage2_learning_rate": 0.000005
+  }
+}

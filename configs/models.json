@@ -1,0 +1,19 @@
+{
+  "models": {
+    "llama-3.2-3b": {"kind": "vllm", "id": "meta-llama/Llama-3.2-3B-Instruct"},
+    "llama-3.1-8b": {"kind": "vllm", "id": "meta-llama/Llama-3.1-8B-Instruct"},
+    "qwen-2.5-3b": {"kind": "vllm", "id": "Qwen/Qwen2.5-3B-Instruct"},
+    "qwen3-8b": {"kind": "vllm", "id": "Qwen/Qwen3-8B"},
+    "gemma-2-2b": {"kind": "vllm", "id": "google/gemma-2-2b-it"},
+    "gemma-2-9b": {"kind": "vllm", "id": "google/gemma-2-9b-it"},
+    "phi4-base": {"kind": "vllm", "id": "microsoft/Phi-4-mini-instruct"},
+    "claude3.5": {"kind": "anthropic", "id": "claude-3-5-sonnet-20241022", "api_key_env": "ANTHROPIC_API_KEY"},
+    "claude4": {"kind": "bedrock", "id": "anthropic.claude-sonnet-4-20250514-v1:0"},
+    "gemini-flash": {"kind": "google", "id": "gemini-2.5-flash", "api_key_env": "GOOGLE_API_KEY"},
+    "gemini-pro": {"kind": "google", "id": "gemini-2.5-pro", "api_key_env": "GOOGLE_API_KEY"},
+    "gpt-mini": {"kind": "openai-chat", "id": "gpt-4o-mini", "api_key_env": "OPENAI_API_KEY"},
+    "gpt4o": {"kind": "openai-chat", "id": "gpt-4o", "api_key_env": "OPENAI_API_KEY"},
+    "gpt5": {"kind": "openai-responses", "id": "gpt-5", "api_key_env": "OPENAI_API_KEY", "reasoning_effort": "minimal"}
+  }
+}
+

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interpol-repro"
+version = "1.0.0"
+description = "Reproducibility code for InterPol: De-anonymizing LM Arena via Interpolated Preference Learning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=0.34",
+  "choix>=0.3",
+  "datasets>=2.20",
+  "deepspeed>=0.14",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyarrow>=15",
+  "scikit-learn>=1.4",
+  "seaborn>=0.13",
+  "sentence-transformers>=3.0",
+  "torch>=2.3",
+  "tqdm>=4.66",
+  "transformers>=4.48",
+]
+
+[project.optional-dependencies]
+generation = [
+  "anthropic>=0.34",
+  "boto3>=1.34",
+  "google-generativeai>=0.8",
+  "openai>=1.54",
+  "python-dotenv>=1.0",
+  "vllm>=0.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
